@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="site-shell">
+    <section class="site-stage">
+      <div class="site-copy">
+        <p class="site-eyebrow">Official Website Demo</p>
+        <h1>Chat support appears here as a compact assistant.</h1>
+        <p>
+          This page intentionally stays minimal so the FAQ assistant behaves like a real website chat widget instead of a full-page app.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <button id="chatLauncher" class="chat-launcher" type="button" aria-expanded="false" aria-controls="chatWidget">
+    Open Chat
+  </button>
+
+  <section id="chatWidget" class="chat-widget hidden" aria-hidden="true">
+    <div class="chat-widget__header">
+      <div>
+        <p class="chat-widget__eyebrow">IMPRENT Assistant</p>
+        <h2>How can I help?</h2>
+      </div>
+      <button id="closeChatButton" class="chat-widget__close" type="button" aria-label="Close chatbot">x</button>
+    </div>
+
+    <div class="chat-widget__body">
+      <div class="chat-widget__scroll">
+        <section class="navigation-card">
+          <div class="panel-header compact-header">
+            <div>
+              <p class="answer-label">Browse FAQ</p>
+              <h2>Categories</h2>
+            </div>
+            <p class="compact-copy">Select a topic to reveal its questions.</p>
+          </div>
+          <div id="categoryButtons" class="category-grid" aria-label="FAQ categories"></div>
+        </section>
+
+        <section class="panel panel-left">
+          <div class="panel-header question-header tight-top">
+            <h2>Questions</h2>
+            <p id="questionPanelHint">Select a category to view its FAQs.</p>
+          </div>
+          <ul id="questionList" class="question-list" aria-label="Questions"></ul>
+        </section>
+
+        <article class="answer-card">
+          <div class="answer-header">
+            <div>
+              <p class="answer-label">Conversation</p>
+              <h2>Answers</h2>
+            </div>
+          </div>
+          <div id="conversationHistory" class="conversation-history">
+            <div class="history-empty">
+              Exact FAQ answers will appear here. If there is no exact match, you will see related suggestions instead.
+            </div>
+          </div>
+          <div id="relatedQuestionsBlock" class="related-block hidden">
+            <p class="related-label">Related questions</p>
+            <div id="relatedQuestions" class="related-questions"></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="chat-input-bar">
+        <div class="search-card search-card--footer">
+          <label class="search-label" for="searchInput">Search the FAQ document</label>
+          <div class="search-row">
+            <input id="searchInput" type="text" placeholder="Ask about leave, permissions, STARTIFY..." />
+            <button id="voiceButton" type="button" class="voice-button" aria-pressed="false">Voice</button>
+            <button id="searchButton" type="button" class="primary-button">Search</button>
+          </div>
+          <p id="voiceStatus" class="voice-status">Voice input is ready when your browser supports speech recognition.</p>
+        </div>
+      </div>
+
+      <section class="contact-card contact-card--footer">
+        <h3 class="contact-heading">For anymore queries regarding IMPRENT:</h3>
+        <div class="contact-actions">
+          <a class="contact-button email-button" href="https://mail.google.com/mail/?view=cm&fs=1&to=cedau.outreach@gmail.com" target="_blank" rel="noreferrer">
+            <span class="contact-icon">@</span>
+            <span>Email Us</span>
+          </a>
+          <a class="contact-button call-button" href="tel:04422359290">
+            <span class="contact-icon">Call</span>
+            <span>Call 044 2235 9290 / 9289</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

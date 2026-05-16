@@ -1,0 +1,44 @@
+{
+  "HR": [
+    {
+      "question": "What is the leave policy?",
+      "answer": "Employees receive 18 paid leave days per year, excluding public holidays. Planned leave should be submitted through the HR portal at least 3 working days in advance."
+    },
+    {
+      "question": "How do I apply for maternity or paternity leave?",
+      "answer": "Submit your leave request in the HR portal, then upload the required supporting documents. HR will review the request and confirm the approved dates by email."
+    },
+    {
+      "question": "How can I update my bank account details?",
+      "answer": "Go to the employee self-service section of the HR portal, open Payroll Details, and update your bank information. Changes submitted before the 20th of the month apply to the next payroll cycle."
+    }
+  ],
+  "IT": [
+    {
+      "question": "How do I reset my password?",
+      "answer": "Use the company password reset portal and complete multi-factor verification. If you cannot access the portal, contact the IT help desk for manual assistance."
+    },
+    {
+      "question": "How can I request a new laptop?",
+      "answer": "Raise a hardware request in the IT service desk portal with your manager approval attached. Standard fulfillment time is 5 business days."
+    },
+    {
+      "question": "What should I do if VPN access is not working?",
+      "answer": "First restart the VPN client and verify your internet connection. If the issue continues, create an IT ticket with the error message and your device name."
+    }
+  ],
+  "Finance": [
+    {
+      "question": "How do I submit a reimbursement claim?",
+      "answer": "Upload your receipts in the expense management portal, choose the correct expense category, and submit the claim for manager approval. Approved claims are reimbursed in the next payment cycle."
+    },
+    {
+      "question": "When is salary paid?",
+      "answer": "Salary is processed on the last working day of each month. If that day falls on a bank holiday, payment is made on the previous working day."
+    },
+    {
+      "question": "How do I download my payslip?",
+      "answer": "Sign in to the payroll portal, open the Payslips section, and select the month you want to download. Payslips are available in PDF format."
+    }
+  ]
+}
